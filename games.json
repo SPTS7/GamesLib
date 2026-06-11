@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Catan",
+    "owner": "Simão",
+    "players_custom": "3-4",
+    "difficulty_custom": "Medium-Light",
+    "bgg_id": "13",
+    "description": "In Catan, players try to be the dominant force on the island of Catan by building settlements, cities, and roads. On each turn dice are rolled to determine what resources the island produces. Players collect these resources (cards) — wood, grain, brick, sheep, or ore — to build up their civilizations to get to 10 victory points and win the game.",
+    "thumbnail": "https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?w=200&auto=format&fit=crop&q=60",
+    "image": "https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?w=800&auto=format&fit=crop&q=80",
+    "players_bgg": "3-4",
+    "difficulty_bgg": "2.32",
+    "bgg_name": "Catan"
+  },
+  {
+    "name": "Wingspan",
+    "owner": "Rita",
+    "players_custom": "1-5",
+    "difficulty_custom": "Medium",
+    "bgg_id": "266192",
+    "description": "Wingspan is a competitive, medium-weight, card-driven, engine-building board game from Stonemaier Games. You are bird enthusiasts — researchers, bird watchers, ornithologists, and collectors — seeking to discover and attract the best birds to your network of wildlife preserves.",
+    "thumbnail": "https://images.unsplash.com/photo-1516280440614-37939bbacd6a?w=200&auto=format&fit=crop&q=60",
+    "image": "https://images.unsplash.com/photo-1516280440614-37939bbacd6a?w=800&auto=format&fit=crop&q=80",
+    "players_bgg": "1-5",
+    "difficulty_bgg": "2.45",
+    "bgg_name": "Wingspan"
+  },
+  {
+    "name": "Carcassonne",
+    "owner": "João",
+    "players_custom": "2-5",
+    "difficulty_custom": "Light",
+    "bgg_id": "822",
+    "description": "Carcassonne is a tile-placement game in which the players draw and place a tile with a piece of southern French landscape on it. The tile might feature a city, a road, a cloister, grassland or some combination thereof, and it must be placed adjacent to tiles that have already been played, in such a way that cities are connected to cities, roads to roads, etcetera.",
+    "thumbnail": "https://images.unsplash.com/photo-1606167668584-78701c57f13d?w=200&auto=format&fit=crop&q=60",
+    "image": "https://images.unsplash.com/photo-1606167668584-78701c57f13d?w=800&auto=format&fit=crop&q=80",
+    "players_bgg": "2-5",
+    "difficulty_bgg": "1.9",
+    "bgg_name": "Carcassonne"
+  },
+  {
+    "name": "Dune: Imperium",
+    "owner": "Simão",
+    "players_custom": "1-4",
+    "difficulty_custom": "Medium-Heavy",
+    "bgg_id": "316567",
+    "description": "Dune: Imperium is a game that finds inspiration in elements and characters from the Dune franchise, both the new film from Legendary Pictures and the seminal literary series from Frank Herbert. As a leader of one of the Great Houses of the Landsraad, marshal your forces and your spies. Conflict is inevitable, and the outcome is uncertain. Will you choose military might or political intrigue?",
+    "thumbnail": "https://images.unsplash.com/photo-1547887537-6158d64c35b3?w=200&auto=format&fit=crop&q=60",
+    "image": "https://images.unsplash.com/photo-1547887537-6158d64c35b3?w=800&auto=format&fit=crop&q=80",
+    "players_bgg": "1-4",
+    "difficulty_bgg": "3.4",
+    "bgg_name": "Dune: Imperium"
+  },
+  {
+    "name": "Ticket to Ride",
+    "owner": "Rita",
+    "players_custom": "2-5",
+    "difficulty_custom": "Light",
+    "bgg_id": "9209",
+    "description": "Ticket to Ride is a cross-country train adventure game in which players collect and play matching train cards to claim railway routes connecting cities throughout North America. The longer the routes, the more points they earn. Additional points come to those who can fulfill their Destination Tickets by connecting two distant cities, and to the player who builds the longest continuous railway.",
+    "thumbnail": "https://images.unsplash.com/photo-1532103054090-334e6e60ab29?w=200&auto=format&fit=crop&q=60",
+    "image": "https://images.unsplash.com/photo-1532103054090-334e6e60ab29?w=800&auto=format&fit=crop&q=80",
+    "players_bgg": "2-5",
+    "difficulty_bgg": "1.84",
+    "bgg_name": "Ticket to Ride"
+  },
+  {
+    "name": "Azul",
+    "owner": "João",
+    "players_custom": "2-4",
+    "difficulty_custom": "Light",
+    "bgg_id": "230791",
+    "description": "Introduced by the Moors, azulejos (originally white and blue ceramic tiles) were fully embraced by the Portuguese when their king Manuel I, on a visit to the Alhambra palace in Southern Spain, was mesmerized by the stunning beauty of the Moorish decorative tiles. Azul invites board game players to decorate the walls of the Royal Palace of Evora.",
+    "thumbnail": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=200&auto=format&fit=crop&q=60",
+    "image": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?w=800&auto=format&fit=crop&q=80",
+    "players_bgg": "2-4",
+    "difficulty_bgg": "1.76",
+    "bgg_name": "Azul"
+  }
+]
